@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#10141C"
+    android:gravity="center"
+    android:orientation="vertical"
+    android:padding="32dp">
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Qurilma rolini tanlang"
+        android:textColor="#FFFFFF"
+        android:textSize="26sp"
+        android:textStyle="bold" />
+
+    <TextView
+        android:id="@+id/tvDeviceId"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="8dp"
+        android:textColor="#9AA4B2"
+        android:textSize="14sp" />
+
+    <Button
+        android:id="@+id/btnRoleTv"
+        android:layout_width="320dp"
+        android:layout_height="64dp"
+        android:layout_marginTop="28dp"
+        android:text="Men TVman (Ekran va Monitor)"
+        android:textAllCaps="false"
+        android:textSize="18sp" />
+
+    <Button
+        android:id="@+id/btnRolePhone"
+        android:layout_width="320dp"
+        android:layout_height="64dp"
+        android:layout_marginTop="16dp"
+        android:text="Men Smartfonman (Kamera va Pult)"
+        android:textAllCaps="false"
+        android:textSize="18sp" />
+</LinearLayout>
